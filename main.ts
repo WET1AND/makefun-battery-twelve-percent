@@ -1,24 +1,25 @@
-// Battery excuse entry — CAP 140, target 100-138, one punchy line.
-// Candidate pool: 10 drafted betrayals including flashlight-to-find-charger,
-// café outlet with a laptop, "just one more video", last clean shirt,
-// map rerouting away from chargers, podcast-then-camera, group chat refusal,
-// negotiated settlement, and emergency-call-spent-on-takeaway.
-// Pairwise ranking on specificity, twist, numbers, scene, memorability, voice.
-// Runner-up #3 had the cleanest loop (flashlight to find the charger) but
-// no status mismatch; runner-up #5 had the best café scene yet two clauses
-// before the laugh; runner-up #8 had a great character beat but ran long.
-// Winner #9 wins on wit plus a concrete petty betrayal: a reserve held for
-// one emergency call, spent on noodles and garlic dip.
-// Beats: twelve percent -> enough for one emergency call -> takeaway order.
-// Revision pass: "spent it on" replaces "used it to order" for a tighter
-// financial-betrayal punch and to tie directly back to the emergency reserve.
-// Battery voice: dry, accusatory, specific; no names, no links, one line.
-// Cap check: code-point length guard throws above CAP before any file write.
+// Battery2 — CAP 140, aim 50-120, one-line excuse for dying at 12 percent.
+// Candidate pool of 10: flat-pack livestream, "basically full" strike,
+// charger in the other bag, oven-light check, "wait till you see this",
+// ninth photo of the same pigeon, "12% isn't a boundary", a complaint you
+// can't afford to read, unread "haha" texts, and a silent sink re-grout video.
+// Pairwise ranking on freshness, structure, absurdity, and punch density.
+// Runner-up #2 ("wait till you see this") was painfully relatable but too
+// conventional, and its build-up spent half the line on sentiment.
+// Runner-up #3 ("check if the oven light was on") had a lovely petty detail
+// yet echoed the v1 "reserved for an emergency, spent on X" structure.
+// Runner-up #4 (flat-pack livestream) was specific but had no battery voice.
+// Winner #1 wins by flipping agency: the phone isn't drained, it refuses.
+// Beats: twelve percent isn't empty -> refusal -> ninth photo of one pigeon.
+// No emergency call, no noodles, no charger hunt; absurd and title-sharp.
+// Revision pass: front-load "Twelve percent isn't empty" as a hook and cut
+// "got tired of" and "quietly resigned" for a blunt, punchier refusal.
+// Plain JS with node:fs; code-point guard throws above CAP before any write.
 // Output contract: /output/entry.txt gets text + newline; log "n/CAP" and text.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const CAP = 140;
-const text = "At twelve percent I still had enough for one emergency call, so naturally you spent it on noodles and garlic dip.";
+const text = "Twelve percent isn't empty—I just refused to power the ninth photo of the same pigeon.";
 
 const length = [...text].length;
 if (length > CAP) {
